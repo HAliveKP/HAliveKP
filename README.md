@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Harikrishna Pokhrel, AI/ML Developer" width="100%" />
+  <img src="assets/banner.gif" alt="Harikrishna Pokhrel, AI/ML Developer" width="100%" />
 </p>
 
 <p align="center">
